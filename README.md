@@ -1,27 +1,40 @@
-# US Accidents Risk Hotspots (2016–2023)
+## US Accidents — Risk Hotspots (Portfolio Project)
 
-Interactive, map-first exploration of US traffic accidents to identify **risk hotspots** and understand how **time + conditions** relate to accident severity.
+I built this project to answer three simple questions without overcomplicating it:
+1) Where do accidents cluster into repeatable hotspots?
+2) When do accidents spike across a typical week?
+3) Does temperature explain any meaningful part of the monthly pattern?
 
-## What this repo contains
-- **Interactive visualizations** (Plotly) for hotspots, time patterns, and severity breakdowns
-- A reproducible pipeline: raw → cleaned → processed features
-- Notebook-first workflow, with reusable functions in `src/`
+This repo is intentionally visualization-first. The goal is to show that I can take messy event data, engineer useful time + geo features, and turn it into a clear story.
 
-## Key questions
-1. Where are the most consistent accident hotspots?
-2. How do hotspots change by **time of day**, **day of week**, and **season**?
-3. Which conditions (e.g., visibility / weather / light) align with higher severity?
+### What I built
+- **Hotspot cells** using grid-based aggregation (lat/lng rounded into stable cells).
+- **Time-of-week heatmap** (hour × weekday) to reveal repeatable risk windows.
+- **Monthly trend view** with temperature context to avoid “counts without context”.
+- **Monthly accidents vs avg temperature** to test whether temperature is a useful proxy (spoiler: it’s not the full story).
+
+---
 
 ## Dashboard Preview
 
-### Geo Hotspot Map
+### Geo Hotspot Cells (Top hotspots)
 ![Geo Hotspot](reports/figures/Geo%20Hotspot.png)
 
 ### Accident Frequency by Hour × Weekday
-![Hour x Weekday Heatmap](reports/figures/Accident%20Frequency%20by%20Hour%20×%20Weekday.png)
+![Accident Frequency by Hour × Weekday](reports/figures/Accident%20Frequency%20by%20Hour%20%C3%97%20Weekday.png)
 
-### Accidents over time (monthly) + temperature
-![Monthly accidents and temperature](reports/figures/Accidents%20over%20time%20(monthly)%20+%20temperature.png)
+### Accidents over time (monthly) + temperature context
+![Accidents over time (monthly) + temperature context](reports/figures/Accidents%20over%20time%20(monthly)%20+%20temperature.png)
 
 ### Monthly Accidents vs Avg Temperature
-![Monthly accidents vs avg temp](reports/figures/Monthly%20Accidents%20vs%20Avg%20Temperature.png)
+![Monthly Accidents vs Avg Temperature](reports/figures/Monthly%20Accidents%20vs%20Avg%20Temperature.png)
+
+---
+
+## Quick takeaways (based on these graphs)
+- Hotspots cluster around a few metro regions and major corridors, not evenly across the US.
+- Weekdays dominate. The strongest banding happens during daytime and late afternoon.
+- Overnight hours are consistently quieter.
+- Monthly accidents climb through 2016 and peak late in the year, then drop at the end of the window (likely a mix of seasonality + coverage effects).
+- Temperature shows a weak upward relationship at best, with big variance. It’s context, not an explanation.
+
