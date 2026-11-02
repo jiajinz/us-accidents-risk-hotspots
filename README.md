@@ -1,11 +1,10 @@
 ## US Accidents — Risk Hotspots (Portfolio Project)
 
-I built this project to answer three simple questions without overcomplicating it:
+I built this project to answer three simple questions:
 1) Where do accidents cluster into repeatable hotspots?
 2) When do accidents spike across a typical week?
 3) Does temperature explain any meaningful part of the monthly pattern?
 
-This repo is intentionally visualization-first. The goal is to show that I can take messy event data, engineer useful time + geo features, and turn it into a clear story.
 
 ### What I built
 - **Hotspot cells** using grid-based aggregation (lat/lng rounded into stable cells).
