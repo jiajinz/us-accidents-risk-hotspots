@@ -37,3 +37,7 @@ I built this project to answer three simple questions:
 - Monthly accidents climb through 2016 and peak late in the year, then drop at the end of the window (likely a mix of seasonality + coverage effects).
 - Temperature shows a weak upward relationship at best, with big variance. It’s context, not an explanation.
 
+## License
+
+Original work in this repository is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Underlying datasets and other third-party materials remain subject to their respective terms and rights.
+
